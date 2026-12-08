@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-08T18:01:33.856431+00:00",
-  "price_timestamp": "2026-12-08T17:55:00+00:00",
-  "last_bid": 3789.89797294253,
-  "pre_return_24h": 0.004910882464866061,
+  "generated_at": "2026-12-08T19:08:05.920059+00:00",
+  "price_timestamp": "2026-12-08T19:00:00+00:00",
+  "last_bid": 3789.817515811165,
+  "pre_return_24h": 0.0026226648218896638,
   "price_source": "Dukascopy XAUUSD spot",
-  "calendar_last_updated": "2026-12-08T18:01:33.856456+00:00",
-  "research_last_updated": "2026-12-08T18:01:33.856459+00:00",
+  "calendar_last_updated": "2026-12-08T19:08:05.920085+00:00",
+  "research_last_updated": "2026-12-08T19:08:05.920089+00:00",
   "source_note": "Free public sources; timestamps may lag and scheduled jobs can be delayed."
 }
